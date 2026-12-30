@@ -5,8 +5,8 @@ go 1.23
 require (
 	github.com/bradfitz/gomemcache v0.0.0-20260422231931-4d751bb6e37c
 	github.com/storage-lock/go-memcache-storage v0.1.0
-	github.com/storage-lock/go-storage v0.1.1
-	github.com/storage-lock/go-storage-lock v0.3.2
+	github.com/storage-lock/go-storage v0.2.0
+	github.com/storage-lock/go-storage-lock v0.3.8
 	github.com/storage-lock/go-storage-lock-factory v0.1.0
 	github.com/stretchr/testify v1.11.1
 )
